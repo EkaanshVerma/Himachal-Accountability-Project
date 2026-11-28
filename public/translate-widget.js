@@ -34,18 +34,18 @@
       z-index: 99999;
       display: flex;
       align-items: center;
-      gap: 7px;
-      padding: 10px 16px;
+      justify-content: center;
+      padding: 10px 24px;
       border-radius: 999px;
-      border: none;
+      border: 2px solid #d9a04e;
       cursor: pointer;
       font-family: 'Space Grotesk', 'IBM Plex Sans', sans-serif;
       font-size: 13px;
       font-weight: 600;
-      letter-spacing: 0.03em;
-      line-height: 1;
+      letter-spacing: 0.02em;
+      line-height: 1.25;
       box-shadow: 0 4px 18px rgba(0,0,0,0.22), 0 1px 4px rgba(0,0,0,0.12);
-      background: #2d6a4f;
+      background: #245c3f;
       color: #fff;
       transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
       user-select: none;
@@ -60,23 +60,20 @@
     #hap-translate-btn:active {
       transform: translateY(0);
     }
-    #hap-translate-btn .hap-tr-icon {
-      font-size: 16px;
-      line-height: 1;
-    }
     #hap-translate-btn .hap-tr-label {
       display: flex;
       flex-direction: column;
-      align-items: flex-start;
-      gap: 1px;
+      align-items: center;
+      text-align: center;
+      gap: 2px;
     }
     #hap-translate-btn .hap-tr-current {
       font-size: 11px;
-      opacity: 0.75;
+      opacity: 0.85;
       font-weight: 400;
     }
     #hap-translate-btn .hap-tr-next {
-      font-size: 13px;
+      font-size: 14px;
       font-weight: 700;
     }
     /* hide Google's own toolbar bar that appears at the top */
@@ -88,7 +85,7 @@
       #hap-translate-btn {
         right: 12px;
         bottom: 70px;
-        padding: 9px 13px;
+        padding: 9px 18px;
         font-size: 12px;
       }
     }
@@ -100,7 +97,12 @@
   btn.id = 'hap-translate-btn';
   btn.className = 'notranslate';
   btn.setAttribute('aria-label', 'Toggle language between English and Hindi');
-  btn.innerHTML = `<span class="hap-tr-next" id="hap-tr-next-lang">हिन्दी</span>`;
+  btn.innerHTML = `
+    <span class="hap-tr-label">
+      <span class="hap-tr-current" id="hap-tr-cur-lang">वर्तमान भाषा: अंग्रेजी</span>
+      <span class="hap-tr-next" id="hap-tr-next-lang">हिंदी में बदलें</span>
+    </span>
+  `;
   document.body.appendChild(btn);
 
   /* ── 4. Language state helpers ──────────────────────────────────────── */
@@ -126,9 +128,14 @@
   }
 
   function updateButtonUI(lang) {
+    const curEl = document.getElementById('hap-tr-cur-lang');
     const nextEl = document.getElementById('hap-tr-next-lang');
-    if (nextEl) {
-      nextEl.textContent = (lang === 'hi') ? 'English' : 'हिन्दी';
+    if (lang === 'hi') {
+      if (curEl) curEl.textContent = 'Current Language: Hindi';
+      if (nextEl) nextEl.textContent = 'Switch to English';
+    } else {
+      if (curEl) curEl.textContent = 'वर्तमान भाषा: अंग्रेजी';
+      if (nextEl) nextEl.textContent = 'हिंदी में बदलें';
     }
   }
 
