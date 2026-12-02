@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://himachalaccountability.org/</loc>
+    <loc>https://www.himachalaccountability.org/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/dashboard.html</loc>
+    <loc>https://www.himachalaccountability.org/dashboard.html</loc>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/report-issue.html</loc>
+    <loc>https://www.himachalaccountability.org/report-issue.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/compare.html</loc>
+    <loc>https://www.himachalaccountability.org/compare.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/mlas.html</loc>
+    <loc>https://www.himachalaccountability.org/mlas.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/ask.html</loc>
+    <loc>https://www.himachalaccountability.org/ask.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/about.html</loc>
+    <loc>https://www.himachalaccountability.org/about.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/mla_perception.html</loc>
+    <loc>https://www.himachalaccountability.org/mla_perception.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/donate.html</loc>
+    <loc>https://www.himachalaccountability.org/donate.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/join.html</loc>
+    <loc>https://www.himachalaccountability.org/join.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/contact.html</loc>
+    <loc>https://www.himachalaccountability.org/contact.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://himachalaccountability.org/data-methodology.html</loc>
+    <loc>https://www.himachalaccountability.org/data-methodology.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
-  <url><loc>https://himachalaccountability.org/bilaspur.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/chamba.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/hamirpur.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/kangra.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/kinnaur.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/kullu.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/lahaul-spiti.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/mandi.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/shimla.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/sirmaur.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/solan.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://himachalaccountability.org/una.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/bilaspur.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/chamba.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/hamirpur.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/kangra.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/kinnaur.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/kullu.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/lahaul-spiti.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/mandi.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/shimla.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/sirmaur.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/solan.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.himachalaccountability.org/una.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>

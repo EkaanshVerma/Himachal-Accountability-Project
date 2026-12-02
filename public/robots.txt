@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://himachalaccountability.org/sitemap.xml
+Sitemap: https://www.himachalaccountability.org/sitemap.xml
