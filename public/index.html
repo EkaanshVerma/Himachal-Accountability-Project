@@ -15,8 +15,14 @@
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Himachal Accountability Project — We track what's broken until it's fixed</title>
-<meta name="description" content="An independent, non-partisan civic platform that lets residents of Himachal Pradesh log broken infrastructure with GPS proof and photo evidence, and tracks how long it stays unresolved.">
+<title>Himachal Accountability Project — Civic Ledger for Himachal Pradesh</title>
+<meta name="description" content="Independent civic ledger for Himachal Pradesh. Log broken roads, dry taps, and delays with GPS and photo proof.">
+<link rel="canonical" href="https://himachalaccountability.org/">
+<meta property="og:title" content="Himachal Accountability Project — Civic Ledger">
+<meta property="og:description" content="Independent civic ledger for Himachal Pradesh. Log broken roads, dry taps, and delays with GPS and photo proof.">
+<meta property="og:url" content="https://himachalaccountability.org/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://himachalaccountability.org/images/hap_logo.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -995,24 +1001,32 @@
   window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
-  <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css"/>
 <!-- SEO JSON-LD Schema -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebSite",
+      "@id": "https://himachalaccountability.org/#website",
+      "url": "https://himachalaccountability.org/",
+      "name": "Himachal Accountability Project",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://himachalaccountability.org/#organization"
+      }
+    },
+    {
       "@type": "Organization",
-      "@id": "https://thehap.vercel.app/#organization",
+      "@id": "https://himachalaccountability.org/#organization",
       "name": "Himachal Accountability Project",
       "alternateName": "HAP",
-      "url": "https://thehap.vercel.app",
-      "logo": "https://thehap.vercel.app/images/hap_logo.png",
-      "description": "Himachal Accountability Project (HAP) is a civic-tech platform that maps administrative delays, road blockages, and public grievances across Himachal Pradesh through verified GPS data and open tracking.",
-      "foundingLocation": {
-        "@type": "Place",
-        "name": "Shimla, Himachal Pradesh, India"
+      "url": "https://himachalaccountability.org/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://himachalaccountability.org/images/hap_logo.png"
       },
+      "description": "Independent civic ledger mapping administrative delays, road blockages, and public grievances across all 12 districts of Himachal Pradesh.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Shimla",
@@ -1020,39 +1034,27 @@
         "addressCountry": "IN"
       },
       "founder": {
-        "@id": "https://ekaanshverma.hostmyhtml.com/#person"
+        "@id": "https://himachalaccountability.org/#founder"
       },
       "sameAs": [
-        "https://x.com/TheHAPofficial"
+        "https://x.com/TheHAPofficial",
+        "https://instagram.com/thehapofficial",
+        "https://www.linkedin.com/company/thehap"
       ]
     },
     {
       "@type": "Person",
-      "@id": "https://ekaanshverma.hostmyhtml.com/#person",
+      "@id": "https://himachalaccountability.org/#founder",
       "name": "Ekaansh Verma",
-      "jobTitle": ["Founder", "Technology Entrepreneur", "Civic Tech Advocate"],
-      "url": "https://ekaanshverma.hostmyhtml.com",
-      "image": "https://thehap.vercel.app/images/ekaansh.jpg",
-      "description": "Ekaansh Verma is a technology entrepreneur and civic tech advocate based in Shimla, Himachal Pradesh. He is the founder of the Himachal Accountability Project (HAP) and Stride, and the author of 'Tenets to Govern By'.",
-      "worksFor": [
-        {
-          "@type": "Organization",
-          "name": "Himachal Accountability Project"
-        },
-        {
-          "@type": "Organization",
-          "name": "Stride"
-        },
-        {
-          "@type": "Organization",
-          "name": "Verma Digital"
-        }
-      ],
-      "knowsAbout": ["Civic Technology", "Public Policy", "Governance", "Entrepreneurship"],
+      "jobTitle": "Founder",
+      "url": "https://share.google/uW8aT1ri3QYmPlAxa",
+      "image": "https://himachalaccountability.org/images/ekaansh.jpg",
+      "worksFor": {
+        "@id": "https://himachalaccountability.org/#organization"
+      },
       "sameAs": [
         "https://instagram.com/ekaansh_verma",
-        "https://linkedin.com/company/ekaansh-verma",
-        "https://ekaanshverma.hostmyhtml.com"
+        "https://share.google/uW8aT1ri3QYmPlAxa"
       ]
     }
   ]
@@ -1060,6 +1062,15 @@
 </script>
   <link rel="stylesheet" href="css/universal-navbar.css">
   <link rel="stylesheet" href="css/universal-footer.css">
+  <style>
+    html { scroll-behavior: smooth; }
+    @media (max-width: 768px) {
+      .btn, button, select, input, a.btn-ghost, .hap-footer-links a {
+        min-height: 44px;
+      }
+      .hero-ctas { gap: 12px; }
+    }
+  </style>
 </head>
 <body>
 <script src="js/page-loader.js"></script>
@@ -1558,7 +1569,11 @@
       }
     }
     build();
-    window.addEventListener('resize', build);
+    var resizeTimer;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(build, 180);
+    }, { passive: true });
   })();
 
   // --- hero load sequence ---
@@ -1918,24 +1933,6 @@
 </script>
 
 
-<!-- Lenis Premium Inertia Smooth Scroll Library -->
-<script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-<script>
-  // Initialize Lenis Luxurious Slow Inertia Scroll
-  const lenis = new Lenis({
-    duration: 1.5,           // Slow, weighted luxury deceleration
-    easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)), // Silky exponential curve
-    smoothWheel: true,
-    wheelMultiplier: 0.85,    // Weighted scroll momentum
-    touchMultiplier: 1.4,
-  });
-
-  function raf(time) {
-    lenis.raf(time);
-    requestAnimationFrame(raf);
-  }
-  requestAnimationFrame(raf);
-</script>
-<script src="translate-widget.js"></script>
+<script defer src="translate-widget.js"></script>
 </body>
 </html>
